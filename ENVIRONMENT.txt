@@ -1,0 +1,23 @@
+System Configuration
+====================
+
+This reproduction bundle was generated in a controlled Linux environment.  The key
+characteristics of the runtime are summarised below.  Capturing these
+details helps ensure that the results can be reproduced on a similar
+system.
+
+- **Operating system:** Linux (Debian/Ubuntu based) on x86‑64
+- **Kernel version:** Linux 6.12.13
+- **Python version:** 3.11.2
+- **C compiler:** GCC 12.2.0
+- **Locale and encoding:** UTF‑8 throughout
+
+The Python environment includes only the standard library and a few
+lightweight dependencies used by the provided scripts (e.g. `pandas`
+for table manipulation).  The bundle does not rely on any platform
+dependent binary packages or floating point hardware; all modular
+arithmetic is implemented using Python’s integer types.
+
+To reproduce the results you should ensure that your system provides
+Python 3.11 or later and that the `pandas` package is available.  All
+other scripts are self‑contained and have no additional dependencies.

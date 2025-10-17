@@ -1,0 +1,42 @@
+order 3	5663
+order 7	4073
+order 5	2728
+mod 8	2700
+order 9	1351
+quad-char 3	1344
+quad-char 5	912
+quad-char {3,5}	558
+quad-char {5,7}	552
+sync 5	540
+mod 16	434
+quad-char {3,7}	278
+tie-infeasible 7	247
+tie-infeasible 5	244
+S2 intersection-infeasible 3	225
+exp-coprime: 2	157
+tie-infeasible 3	156
+mod 3	139
+tie-parity 5	137
+exp-coprime: 3	129
+S2 intersection-infeasible 5	126
+sync + 27/49	112
+S2 keep-A 3	106
+sync + new primes	100
+S2 keep-A 7	95
+S2 intersection-infeasible 7	93
+tie-parity 3	85
+sync {3,9,11}	78
+tie-parity 7	70
+S2 keep-A 5	70
+sync + adaptive primes	62
+exp-coprime: even-even	43
+sync 3	38
+quad-char 7	18
+sync {7,11}	17
+sync 7	14
+sync {5,11}	4
+sync {5,7,13}	2
+sync {3,9,13}	2
+sync {3,5,9,13}	2
+sync {5,13}	1
+sync {7,13}	1
